@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Dota 2 Cup — Регистрация</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="badge">SEASON 2026 • ONLINE</div>
+    <h1>DOTA 2 <span>COLLEGE CUP</span></h1>
+    <p class="subtitle">Студенческий киберспортивный турнир. Собери состав, займи линию и забери кубок.</p>
+
+    <div class="stats-bar">
+      <div class="stat-item">
+        <span class="stat-label">Режим игры</span>
+        <span class="stat-value">5×5 / Captains Mode</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Слотов</span>
+        <span class="stat-value">16 команд</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Формат</span>
+        <span class="stat-value">BO1 / Финал BO3</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- БЛОК РЕГЛАМЕНТА -->
+    <section class="rules-card">
+      <div class="card-header">
+        <h2>Регламент турнира</h2>
+        <span class="step-tag">7 РАЗДЕЛОВ</span>
+      </div>
+      <p class="rules-hint">Нажмите на раздел, чтобы развернуть правила проведения.</p>
+
+      <div class="accordion">
+        <details class="rule-item" open>
+          <summary><span>01</span> Общие положения</summary>
+          <div class="rule-content">
+            <ul>
+              <li><strong>Название турнира:</strong> [College Dota 2 Cup 2026].</li>
+              <li><strong>Дисциплина:</strong> Dota 2 (ПК, актуальный патч в Steam).</li>
+              <li><strong>Формат проведения:</strong> Онлайн (закрытое лобби в клиенте игры).</li>
+              <li><strong>Цели турнира:</strong> популяризация киберспорта среди студентов, развитие командного взаимодействия и организация досуга.</li>
+              <li><strong>Судейская коллегия:</strong> формируется из студентов-организаторов и куратора проекта. Решения судей по спорным ситуациям являются окончательными.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="rule-item">
+          <summary><span>02</span> Требования к участникам и регистрация</summary>
+          <div class="rule-content">
+            <ul>
+              <li><strong>Участники:</strong> к участию допускаются только студенты [Название колледжа] всех курсов и форм обучения.</li>
+              <li><strong>Состав команды:</strong> 5 основных игроков + до 2 запасных (опционально). Один игрок может выступать только за одну команду.</li>
+              <li><strong>Аккаунты:</strong> личный аккаунт Steam с открытым профилем и историей матчей в Dota 2. Запрещена передача аккаунтов (аккшеринг) и игра со смурф-аккаунтов; при наличии блокировок VAC/Game Ban вопрос допуска решается судьёй индивидуально.</li>
+              <li><strong>Сроки регистрации:</strong> заявки подаёт капитан через форму ниже до [Дата и время]. Капитан отвечает за связь с судьями и информирование своей команды.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="rule-item">
+          <summary><span>03</span> Турнирная сетка и формат матчей</summary>
+          <div class="rule-content">
+            <ul>
+              <li><strong>Система проведения:</strong> Single Elimination (на выбывание после одного поражения) или Double Elimination (определяется после закрытия регистрации в зависимости от числа команд).</li>
+              <li><strong>Формат серий:</strong>
+                <ul>
+                  <li>Отборочные раунды и четвертьфиналы: <strong>Best of 1 (BO1)</strong> — до 1 победы.</li>
+                  <li>Полуфиналы и гранд-финал: <strong>Best of 3 (BO3)</strong> — до 2 побед.</li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="rule-item">
+          <summary><span>04</span> Создание лобби и настройки матча</summary>
+          <div class="rule-content">
+            <ul>
+              <li><strong>Режим игры:</strong> Captains Mode (CM).</li>
+              <li><strong>Сервер:</strong> Стокгольм (Россия) или Восточная Европа — по обоюдному согласию; при разногласиях ставится Стокгольм.</li>
+              <li><strong>Выбор стороны / первого пика:</strong>
+                <ul>
+                  <li><em>В BO1:</em> определяется подбрасыванием монетки (`/flip` в чате лобби). Победитель выбирает либо сторону (Radiant / Dire), либо право первого/второго пика.</li>
+                  <li><em>В BO3:</em> на 1-й карте выбор по монетке, на 2-й карте право выбора переходит проигравшей стороне, на 3-й — снова монетка.</li>
+                </ul>
+              </li>
+              <li><strong>Дополнительные параметры:</strong> читы отключены, зрители — только официальные судьи и стримеры турнира.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="rule-item">
+          <summary><span>05</span> Опоздания, паузы и вылеты</summary>
+          <div class="rule-content">
+            <ul>
+              <li><strong>Явка на матч:</strong> команды обязаны зайти в лобби за 10 минут до времени начала по расписанию.</li>
+              <li><strong>Опоздание:</strong> задержка более чем на 15 минут без уважительной причины наказывается техническим поражением (ТП).</li>
+              <li><strong>Паузы:</strong> каждая команда имеет право на 10 минут суммарной паузы за одну карту (при вылете игрока, лагах или проблемах с девайсами).</li>
+              <li><strong>Правила отжатия паузы:</strong> запрещено снимать паузу соперника без его согласия в общем чате и предварительного обратного отсчёта (`3, 2, 1, go`).</li>
+              <li><strong>Пересоздание лобби (Рмейк):</strong> допускается только на стадии драфта (если не сделан первый пик) либо при критическом баге сервера до выхода крипов по решению судьи.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="rule-item">
+          <summary><span>06</span> Честная игра (Fair Play) и замены</summary>
+          <div class="rule-content">
+            <ul>
+              <li><strong>Запрещённый софт:</strong> любые читы, мапхаки, скрипты (авто-хекс, авто-добивание, зуум-хак) и модификации файлов игры караются мгновенной дисквалификацией всей команды.</li>
+              <li><strong>Баги и абузы:</strong> запрещено намеренное использование критических багов игры, ломающих механику или приводящих к крашу сервера.</li>
+              <li><strong>Поведение:</strong> запрещены оскорбления в общем чате, спам паузами и неуважение к соперникам или судьям. За нарушение — предупреждение, при повторении — техническое поражение.</li>
+              <li><strong>Замены:</strong> разрешены только из числа заранее заявленных запасных игроков и только между картами (в BO3) с уведомлением судьи.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="rule-item">
+          <summary><span>07</span> Подведение итогов и награждение</summary>
+          <div class="rule-content">
+            <ul>
+              <li>Призовые места распределяются по результатам финальных игр.</li>
+              <li>Команды, занявшие 1–3 места, награждаются [грамотами от администрации колледжа / призами / баллами активности].</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ФОРМА РЕГИСТРАЦИИ -->
+    <form id="reg-form" class="card" action="https://formspree.io" method="POST">
+      <div class="card-header">
+        <h2>Заявка на участие</h2>
+        <span class="step-tag">СОСТАВ 5 + 2</span>
+      </div>
+
+      <div class="grid-2">
+        <label class="field">
+          <span>Название команды</span>
+          <input type="text" name="team" placeholder="Например: Radiant Students" required>
+        </label>
+
+        <label class="field">
+          <span>Тег (2–5 символов)</span>
+          <input type="text" name="tag" maxlength="5" placeholder="RSTD" required>
+        </label>
+      </div>
+
+      <label class="field">
+        <span>Контакт капитана (Telegram или VK)</span>
+        <input type="text" name="captain_contact" placeholder="@username или https://vk.com..." required>
+      </label>
+
+      <div class="roster-box">
+        <div class="roster-title">Основной состав (5 игроков)</div>
+        <div class="roster-list">
+          <div class="player-row">
+            <span class="num">P1</span>
+            <input type="text" name="player_1" placeholder="Керри (Капитан): Ник / Группа / Ссылка на Steam" required>
+          </div>
+          <div class="player-row">
+            <span class="num">P2</span>
+            <input type="text" name="player_2" placeholder="Мидер: Ник / Группа / Ссылка на Steam" required>
+          </div>
+          <div class="player-row">
+            <span class="num">P3</span>
+            <input type="text" name="player_3" placeholder="Оффлейнер: Ник / Группа / Ссылка на Steam" required>
+          </div>
+          <div class="player-row">
+            <span class="num">P4</span>
+            <input type="text" name="player_4" placeholder="Саппорт 4: Ник / Группа / Ссылка на Steam" required>
+          </div>
+          <div class="player-row">
+            <span class="num">P5</span>
+            <input type="text" name="player_5" placeholder="Фулл-саппорт 5: Ник / Группа / Ссылка на Steam" required>
+          </div>
+        </div>
+      </div>
+
+      <div class="roster-box">
+        <div class="roster-title">Запасные игроки (необязательно)</div>
+        <div class="roster-list">
+          <div class="player-row">
+            <span class="num sub">S1</span>
+                        <input type="text" name="sub_1" placeholder="Запасной 1: Ник / Группа / Ссылка на Steam">
+          </div>
+          <div class="player-row">
+            <span class="num sub">S2</span>
+            <input type="text" name="sub_2" placeholder="Запасной 2: Ник / Группа / Ссылка на Steam">
+          </div>
+        </div>
+      </div>
+
+      <label class="agree">
+        <input type="checkbox" name="rules_agreed" value="Да" required>
+        <span>Подтверждаю, что все игроки являются студентами колледжа и ознакомлены с регламентом</span>
+      </label>
+
+      <button type="submit" class="btn-submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+    </form>
+  </main>
+</body>
+</html>
+
