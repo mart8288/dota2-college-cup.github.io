@@ -1,0 +1,1 @@
+# dota2-college-cup.github.io
